@@ -1,0 +1,45 @@
+@import "primeicons/primeicons.css";
+@import url('https://fonts.googleapis.com/css2?family=Sarabun:wght@300;400;500;600;700&display=swap');
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  height: 100%;
+  font-family: 'Sarabun', 'Segoe UI', sans-serif;
+  font-size: 16px;
+  background: #080b11;
+  color: #e2e8f0;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ── Scrollbar ── */
+::-webkit-scrollbar { width: 5px; height: 5px; }
+::-webkit-scrollbar-track { background: #0f1117; }
+::-webkit-scrollbar-thumb { background: #1e2a3a; border-radius: 4px; }
+::-webkit-scrollbar-thumb:hover { background: #10b981; }
+
+/* ── PrimeNG Toast override → dark ── */
+.p-toast .p-toast-message {
+  background: #0f1117 !important;
+  border: 1px solid #1a2235 !important;
+  color: #e2e8f0 !important;
+}
+.p-toast .p-toast-message.p-toast-message-success {
+  border-left: 4px solid #10b981 !important;
+}
+.p-toast .p-toast-message-icon,
+.p-toast .p-toast-summary { color: #10b981 !important; }
+.p-toast .p-toast-detail { color: #9ca3af !important; }
+
+/* ── PrimeNG Password panel override ── */
+.p-password-panel {
+  background: #161b27 !important;
+  border: 1px solid #1e2a3a !important;
+  border-radius: 10px !important;
+}
+.p-password-meter { background: #1e2330 !important; }
+.p-password-strength-label { color: #9ca3af !important; }

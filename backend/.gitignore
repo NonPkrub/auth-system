@@ -1,0 +1,15 @@
+# Build output
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Vendor
+vendor/
+
+# Temp
+tmp/
+
+# Secret
+.env
